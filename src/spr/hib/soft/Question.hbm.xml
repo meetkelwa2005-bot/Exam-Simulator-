@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping package="spr.hib.soft">
+<class name="Question" table="QuestionTable">
+    <id name="serialNo">
+    <generator class="native"/>
+    </id>
+    <property name="techId"/>
+    <property name="technology"/>
+       <property name="question"/>
+        <property name="choice1"/>
+        <property name="choice2"/>
+        <property name="choice3"/>
+        <property name="choice4"/>
+        <property name="correctChoice"/>
+</class>
+</hibernate-mapping>
+  

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE hibernate-mapping PUBLIC
+"-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+
+<hibernate-mapping package="spr.hib.soft">
+<class name="Student" table="StudentTable11">
+    <id name="StudentId" />
+    <property name="Name"/>
+    <property name="Password"/>
+    <property name="Course"/>
+    <property name="Contact"/>
+    <property name="Country"/>
+       <property name="City"/>
+     <property name="Address"/>
+</class>
+</hibernate-mapping>
